@@ -1,6 +1,6 @@
 # Aim
 Set up, configure, deploy Nginx+PHP
-## Conference
+## Reference
 https://www.runoob.com/docker/docker-install-php.html
 ## Preparations
 Already pull Nginx & PHP from docker instruciton or www.docker.hub.com, and we can make them run without any problem.
@@ -20,4 +20,4 @@ We open a new page and type"127.0.0.1:8083/" and we can see the nginx page shown
 ## Correction
 And there are also some mistakes in codes, which hinder us to get that page successfully.  
 Delete `--link xx`in codes, we don't need to link the later container to the former one.  
-There's no problem with `docker run --name xx -d php`, but I failed to open 127.0.0.1:8083/index.php in browser. I only managed to open 127.0.0.1:8083/index.html. That's because of Nginx can't explain the php codes in index.php, so it consider the file only a file, not a file can be run.
+There's no problem with `docker run --name xx -d php`, but I failed to open 127.0.0.1:8083/index.php in browser. I only managed to open 127.0.0.1:8083/index.html. That's because of Nginx can't explain the php codes in index.php, so it consider the file only a file, not a file can be run.  
