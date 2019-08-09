@@ -25,17 +25,17 @@ But there's a problem when I use --name at the second or third or more later tim
 https://www.runoob.com/docker/docker-install-nginx.html
 ### Notes
 `docker search nginx`  
-> NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
-nginx                     Official build of Nginx.                        3260      [OK]       
-jwilder/nginx-proxy       Automated Nginx reverse proxy for docker c...   674                  [OK]
-richarvey/nginx-php-fpm   Container running Nginx + PHP-FPM capable ...   207                  [OK]
-million12/nginx-php       Nginx + PHP-FPM 5.5, 5.6, 7.0 (NG), CentOS...   67                   [OK]
-maxexcloo/nginx-php       Docker framework container with Nginx and ...   57                   [OK]
+> NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED  
+nginx                     Official build of Nginx.                        3260      [OK]         
+jwilder/nginx-proxy       Automated Nginx reverse proxy for docker c...   674                  [OK]  
+richarvey/nginx-php-fpm   Container running Nginx + PHP-FPM capable ...   207                  [OK]  
+million12/nginx-php       Nginx + PHP-FPM 5.5, 5.6, 7.0 (NG), CentOS...   67                   [OK]  
+maxexcloo/nginx-php       Docker framework container with Nginx and ...   57                   [OK]  
 ...  
 
 `docker pull nginx`  
 `docker images nginx`  
-> REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+> REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
 nginx               latest              555bbd91e13c        3 days ago          182.8 MB  
 
 `docker run --name nginx -p 8081:80 -d nginx`  
