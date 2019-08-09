@@ -25,18 +25,20 @@ But there's a problem when I use --name at the second or third or more later tim
 https://www.runoob.com/docker/docker-install-nginx.html
 ### Notes
 `docker search nginx`  
-> NAME                      DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED  
-nginx                     Official build of Nginx.                        3260      [OK]         
-jwilder/nginx-proxy       Automated Nginx reverse proxy for docker c...   674                  [OK]  
-richarvey/nginx-php-fpm   Container running Nginx + PHP-FPM capable ...   207                  [OK]  
-million12/nginx-php       Nginx + PHP-FPM 5.5, 5.6, 7.0 (NG), CentOS...   67                   [OK]  
+NAME | DESCRIPTION | STARS | OFFICIAL | AUTOMATED  
+ - | - | - | - | -  
+nginx | Official build of Nginx. | 3260 | [OK]         
+jwilder/nginx-proxy |      Automated Nginx reverse proxy for docker c...  | 674         |         [OK]  
+richarvey/nginx-php-fpm |  Container running Nginx + PHP-FPM capable ...  | 207              |    [OK]  
+million12/nginx-php  |     Nginx + PHP-FPM 5.5, 5.6, 7.0 (NG), CentOS...   67                   [OK]  
 maxexcloo/nginx-php       Docker framework container with Nginx and ...   57                   [OK]  
 ...  
 
 `docker pull nginx`  
 `docker images nginx`  
-> REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE  
-nginx               latest              555bbd91e13c        3 days ago          182.8 MB  
+REPOSITORY       |   TAG   |              IMAGE ID         |   CREATED           |  SIZE  
+ - | - | - | - | -
+nginx       |        latest       |       555bbd91e13c  |      3 days ago      |    182.8 MB  
 
 `docker run --name nginx -p 8081:80 -d nginx`  
 `mkdir -p ~/nginx/www ~/nginx/logs ~/nginx/conf`  
@@ -59,4 +61,6 @@ And sometimes we mount it as follows.
 
 In the instructions above, there are 2 things I paid attention to, the -v argument and -p argument.  
 As I said before and we can see in the mamual page or `docker --help` page, attaching -v to the instruction line is to mount someting to container, attaching -p is to assigh the port.  
-Especailly the latter one, actually, we can assigh other ports.
+Especailly the latter one, actually, we can assigh other ports.  
+1. We can open 808* as virtual ports;  
+2. We can mkdir in 8080.  
