@@ -35,3 +35,7 @@ The error message said that our connection timed out. So I looked for help and t
 3.You can use it now.
 ## Apache
 ### Reference
+https://www.runoob.com/docker/docker-install-apache.html
+### Notes
+We should notice that _install apache_ is not the instruction but the aim, so the instruction actually is `docker search httpd`.  
+We can't visit httpd via browser, because we didn't set an address to visit it. So we tried 127.0.0.1(the localhost address).
